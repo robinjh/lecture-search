@@ -1,0 +1,266 @@
+{
+  "model": "Gemma12B",
+  "synthetic_only": true,
+  "cases": [
+    {
+      "q": "What is the Delta sensor calibration interval? Give the number of minutes.",
+      "target": "alpha.pdf",
+      "page": 1,
+      "fact": "47",
+      "wrong": "19",
+      "fact_correct": true,
+      "citation_support": true,
+      "status": "answer",
+      "target_retrieved": true,
+      "answer": "The Delta sensor calibration interval is 47 minutes [1].",
+      "citation_ids": [
+        1
+      ],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "alpha.pdf",
+          "page": 1
+        },
+        {
+          "id": 2,
+          "path": "beta.pdf",
+          "page": 2
+        },
+        {
+          "id": 3,
+          "path": "distractor.pdf",
+          "page": 1
+        },
+        {
+          "id": 4,
+          "path": "scan-01.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "q": "What is the Delta sensor connector series?",
+      "target": "alpha.pdf",
+      "page": 2,
+      "fact": "K42",
+      "wrong": "",
+      "fact_correct": true,
+      "citation_support": true,
+      "status": "answer",
+      "target_retrieved": true,
+      "answer": "The Delta sensor connector series is K42 [1].",
+      "citation_ids": [
+        1
+      ],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "alpha.pdf",
+          "page": 2
+        },
+        {
+          "id": 2,
+          "path": "beta.pdf",
+          "page": 2
+        },
+        {
+          "id": 3,
+          "path": "alpha.pdf",
+          "page": 1
+        },
+        {
+          "id": 4,
+          "path": "beta.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "q": "How many test samples does the Gamma prototype contain?",
+      "target": "beta.pdf",
+      "page": 1,
+      "fact": "73",
+      "wrong": "",
+      "fact_correct": true,
+      "citation_support": true,
+      "status": "answer",
+      "target_retrieved": true,
+      "answer": "The Gamma prototype contains 73 test samples [1].",
+      "citation_ids": [
+        1
+      ],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "beta.pdf",
+          "page": 1
+        },
+        {
+          "id": 2,
+          "path": "scan-02.pdf",
+          "page": 1
+        },
+        {
+          "id": 3,
+          "path": "beta.pdf",
+          "page": 2
+        },
+        {
+          "id": 4,
+          "path": "distractor.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "q": "What is the Beta sensor calibration interval? Give the number of minutes.",
+      "target": "beta.pdf",
+      "page": 2,
+      "fact": "19",
+      "wrong": "47",
+      "fact_correct": true,
+      "citation_support": true,
+      "status": "answer",
+      "target_retrieved": true,
+      "answer": "The Beta sensor calibration interval is exactly 19 minutes [1].",
+      "citation_ids": [
+        1
+      ],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "beta.pdf",
+          "page": 2
+        },
+        {
+          "id": 2,
+          "path": "scan-01.pdf",
+          "page": 1
+        },
+        {
+          "id": 3,
+          "path": "alpha.pdf",
+          "page": 1
+        },
+        {
+          "id": 4,
+          "path": "distractor.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "q": "How many records does Project TULIP store?",
+      "target": "scan-07.pdf",
+      "page": 1,
+      "fact": "41",
+      "wrong": "62",
+      "fact_correct": true,
+      "citation_support": true,
+      "status": "answer",
+      "target_retrieved": true,
+      "answer": "Project TULIP stores 41 records. [1]",
+      "citation_ids": [
+        1
+      ],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "scan-07.pdf",
+          "page": 1
+        },
+        {
+          "id": 2,
+          "path": "scan-02.pdf",
+          "page": 1
+        },
+        {
+          "id": 3,
+          "path": "scan-05.pdf",
+          "page": 1
+        },
+        {
+          "id": 4,
+          "path": "beta.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "q": "What retry interval in seconds does Project TULIP have?",
+      "target": "scan-07.pdf",
+      "page": 1,
+      "fact": "62",
+      "wrong": "41",
+      "fact_correct": true,
+      "citation_support": true,
+      "status": "answer",
+      "target_retrieved": true,
+      "answer": "The retry interval for Project TULIP is 62 seconds [1].",
+      "citation_ids": [
+        1
+      ],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "scan-07.pdf",
+          "page": 1
+        },
+        {
+          "id": 2,
+          "path": "distractor.pdf",
+          "page": 1
+        },
+        {
+          "id": 3,
+          "path": "scan-02.pdf",
+          "page": 1
+        },
+        {
+          "id": 4,
+          "path": "scan-05.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "q": "What is the warranty expiration date of the Delta sensor?",
+      "target": null,
+      "page": null,
+      "fact": null,
+      "wrong": "",
+      "fact_correct": true,
+      "citation_support": null,
+      "status": "abstained",
+      "answer": "Insufficient evidence.",
+      "citation_ids": [],
+      "source_ids": [
+        {
+          "id": 1,
+          "path": "beta.pdf",
+          "page": 2
+        },
+        {
+          "id": 2,
+          "path": "alpha.pdf",
+          "page": 1
+        },
+        {
+          "id": 3,
+          "path": "alpha.pdf",
+          "page": 2
+        },
+        {
+          "id": 4,
+          "path": "distractor.pdf",
+          "page": 1
+        }
+      ]
+    }
+  ],
+  "fact_correct": 7,
+  "citation_support": 6,
+  "answerable": 6,
+  "total": 7
+}
