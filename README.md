@@ -81,7 +81,7 @@ This project does not start/stop a model server, expose a server publicly, or se
 - Text-only PDF indexing; other formats need separate extractors. Character and word tokenization are heuristic; sample-specific retrieval quality varies.
 - OCR candidate scoring can select plausible but incorrect words. More independently labeled real scans and layout-aware OCR are needed before deploying it on a large archive.
 - Citation coverage is syntactic, not guaranteed entailment. Use independent factual/source validation and larger blinded evaluations before accepting answers automatically.
-- No publication/data transfer has been done; choose a repository license before opening-source distribution. All generated demo artifacts are ignored by Git.
+- Only the sanitized original code, synthetic fixtures and aggregate results are published. No private lecture corpus or extracted lecture content is distributed. All generated demo artifacts are ignored by Git.
 
 
 ## Publication scope
